@@ -32,3 +32,6 @@ This project was developed as a practical exercise in web development, database 
 Note
 
 This is an educational project developed for learning purposes.
+
+Project Preview
+![image alt](https://github.com/tibyanma/Image-Gallery/blob/9e4fa3a93270d0b6361e727c90e864c09f534e14/gallery%20previwe.png)
